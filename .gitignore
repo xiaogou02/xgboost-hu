@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+SCI_STEW_result_data_XGBOOST_final/
+SCI_N-BACK_result_data_XGBOOST_final/
+example_results/
