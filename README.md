@@ -2,13 +2,20 @@
 
 本目录包含最终版 XGBoost 训练脚本及其依赖的特征数据，可直接运行复现论文结果。
 
+## 代码来源与致谢
+
+- `feature_reprocess.py` 复用自原 DHPL（DHPL-net）工程（组员 Jing Zhang 的工作），本仓库未对其做任何修改，内容与原工程中的版本完全一致。
+- 两个 XGBoost 训练脚本仅通过 `from feature_reprocess import Datasets` 调用其中已有的特征读取函数，未新增预处理逻辑：
+  - STEW：`get_3Dfeatures_forSTEW_class2_afterICA_Liuyi_improve2_for_slipWindow_independent`
+  - N-BACK：`get_3Dfeatures_forNBack_class2_afterICA_Liuyi_improve2_forCopy3_2_Attention_slipWindow`
+
 ## 目录结构
 
 ```
 xgboost/
 ├── HAN_my_test_1_copy3_2_improve_Neweast_NewOrder_STEW_XGBoost.py
 ├── HAN_my_test_1_copy3_2_improve_Neweast_NewOrder_NBACK_XGBoost.py
-├── feature_reprocess.py
+├── feature_reprocess.py   # 复用自原 DHPL 工程，未修改
 ├── requirements.txt
 ├── README.md
 ├── feature_STEW/ICA_byHand1/
